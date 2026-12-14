@@ -2,8 +2,7 @@
 
 namespace App\Http\Controllers;
 
-use App\Http\Requests\StoreBottleRequest;
-use App\Http\Requests\UpdateBottleRequest;
+use Illuminate\Http\Request;
 use App\Models\Bottle;
 
 class BottleController extends Controller
@@ -13,7 +12,7 @@ class BottleController extends Controller
      */
     public function index()
     {
-        
+        return Bottle::all();
     }
 
     /**
@@ -27,7 +26,7 @@ class BottleController extends Controller
     /**
      * Store a newly created resource in storage.
      */
-    public function store(StoreBottleRequest $request)
+    public function store(Request $request)
     {
         //
     }
@@ -37,7 +36,7 @@ class BottleController extends Controller
      */
     public function show(Bottle $bottle)
     {
-        //
+        return $bottle;
     }
 
     /**
@@ -51,7 +50,7 @@ class BottleController extends Controller
     /**
      * Update the specified resource in storage.
      */
-    public function update(UpdateBottleRequest $request, Bottle $bottle)
+    public function update(Request $request, Bottle $bottle)
     {
         //
     }
