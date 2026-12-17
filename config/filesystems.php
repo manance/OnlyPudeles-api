@@ -60,6 +60,14 @@ return [
             'report' => false,
         ],
 
+        'bottles' => [
+            'driver' => 'local',
+            'root' => public_path('bottles'),
+            'url' => env('APP_URL') . '/bottles',
+            'visibility' => 'public',
+            'throw' => false,
+        ],
+
     ],
 
     /*

@@ -34,9 +34,9 @@ class BottleController extends Controller
     /**
      * Display the specified resource.
      */
-    public function show(Bottle $bottle)
+    public function show(Bottle $pudele)
     {
-        return $bottle;
+        return $pudele;
     }
 
     /**
